@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>My Website</title>
+        <style>
+            /* NAV - mobile first (vertical) */
+            nav a { display: block; }
+
+            /* NAV - desktop (row with gap) */
+            @media(min-width: 768px) {
+                nav { display: flex; gap: 20px; }
+                nav a { display: inline; }
+            }
+
+            /* IMG */
+            .myimg { width: 200px; border-radius: 20px; }
+
+            /* VIDEO - green bg, padding, half width */
+            .myvideo { width: 50vw; background-color: green; padding: 6px; display: block; }
+
+            /* TABLE */
+            table { border-collapse: collapse; width: 50%; }
+            th, td { border: 1px solid black; padding: 8px; text-align: left; }
+            th { background-color: green; color: white; }
+
+            /* BUTTON */
+            .mybtn { background-color: green; border: none; padding: 10px 20px; margin: 10px; color: white; cursor: pointer; }
+            .mybtn:hover { background-color: darkgreen; }
+
+            /* GRID - desktop 4 col */
+            .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+            .grid div { background-color: lightgreen; padding: 20px; text-align: center; }
+
+            /* GRID - mobile 2 col */
+            @media(max-width: 767px) {
+                .grid { grid-template-columns: repeat(2, 1fr); }
+            }
+        </style>
+    </head>
+    <body>
+
+        <!-- NAV -->
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <!-- H1 -->
+        <h1>My Website</h1>
+
+        <!-- IMG -->
+        <img src="tvk vj.jpg" class="myimg">
+
+        <!-- VIDEO -->
+        <video controls class="myvideo">
+            <source src="spider-man-black-web.3840x2160.mp4" type="video/mp4">
+        </video>
+
+        <!-- TABLE 3x3 -->
+        <table>
+            <tr>
+                <th>1</th>
+                <td>Some text</td>
+                <td>Some text</td>
+            </tr>
+            <tr>
+                <th>2</th>
+                <td>Some text</td>
+                <td>Some text</td>
+            </tr>
+            <tr>
+                <th>3</th>
+                <td>Some text</td>
+                <td>Some text</td>
+            </tr>
+        </table>
+
+        <!-- BUTTON -->
+        <button class="mybtn">Click Me</button>
+
+        <!-- GRID -->
+        <div class="grid">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+        </div>
+
+    </body>
+</html>

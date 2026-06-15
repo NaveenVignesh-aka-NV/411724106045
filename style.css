@@ -1,0 +1,84 @@
+/* ===== NAV - Mobile first (vertical) ===== */
+nav a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    padding: 5px;
+}
+
+/* NAV - Desktop (horizontal row with gap) */
+@media(min-width: 768px) {
+    nav {
+        display: flex;
+        gap: 20px;
+    }
+    nav a {
+        display: inline;
+    }
+}
+
+/* ===== IMG - 20px border-radius (odd roll number) ===== */
+.myimg {
+    width: 200px;
+    border-radius: 20px;
+    display: block;
+    margin: 10px;
+}
+
+/* ===== VIDEO - half device width, green bg, padding ===== */
+.myvideo {
+    width: 50vw;
+    background-color: green;
+    padding: 6px;
+    display: block;
+    margin: 10px;
+}
+
+/* ===== TABLE ===== */
+table {
+    border-collapse: collapse;
+    width: 50%;
+    margin: 10px;
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+th {
+    background-color: green;
+    color: white;
+}
+
+/* ===== BUTTON - no border, padding, margin, green bg, hover ===== */
+.mybtn {
+    background-color: green;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    color: white;
+    cursor: pointer;
+}
+.mybtn:hover {
+    background-color: darkgreen;
+}
+
+/* ===== GRID - Desktop first: 4 columns ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 10px;
+}
+.grid div {
+    background-color: lightgreen;
+    padding: 20px;
+    text-align: center;
+}
+
+/* GRID - Mobile: 2 columns */
+@media(max-width: 767px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
